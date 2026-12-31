@@ -1,5 +1,8 @@
 # VideoViewer
 
+> This repository is no longer maintained. It is kept as an archive and may not run in current versions of Max. For analysis of video, see [MGT-python](https://github.com/fourMs/MGT-python).
+
+
 Version: 	   0.1  
 Created date:  2012-02-28  
 Modified date: 2012-02-28
